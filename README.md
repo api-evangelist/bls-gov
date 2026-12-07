@@ -86,7 +86,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Bls Gov Agentic Access](https://apis.io/agentic-access/bls-gov/bls-gov-agentic-access/)
+- [Bureau of Labor Statistics Agentic Access](https://apis.io/agentic-access/bls-gov/bls-gov-agentic-access/)
 
 #### JSON Schema (1)
 
@@ -128,37 +128,38 @@ Postman and Open Collection request collections.
 - [BLS Public Data Popular Series Time Series API](https://apis.io/collections/bls-gov/open-bls-gov-time-series-api/)
 - [BLS Public Data API](https://apis.io/collections/bls-gov/open-bls-public-data-api/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Bureau of Labor Statistics — jsonschema rules](https://apis.io/rules/bls-gov/bls-gov-jsonschema-spectral-rules/)
+- [Bureau of Labor Statistics API Rules](https://apis.io/rules/bls-gov/bls-gov-rules/)
 - [Bureau of Labor Statistics — bls public data api rules](https://apis.io/rules/bls-gov/bls-public-data-api-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Bls Gov Authentication](https://apis.io/security/bls-gov/bls-gov-authentication/)
-- [Bls Gov Domain Security](https://apis.io/security/bls-gov/bls-gov-domain-security/)
+- [Bureau of Labor Statistics Authentication](https://apis.io/security/bls-gov/bls-gov-authentication/)
+- [Bureau of Labor Statistics Domain Security](https://apis.io/security/bls-gov/bls-gov-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Bls Gov Plans Pricing](https://apis.io/plans/bls-gov/bls-gov-plans-pricing/)
+- [Bureau of Labor Statistics Plans Pricing](https://apis.io/plans/bls-gov/bls-gov-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Bls Gov Rate Limits](https://apis.io/rate-limits/bls-gov/bls-gov-rate-limits/)
+- [Bureau of Labor Statistics Rate Limits](https://apis.io/rate-limits/bls-gov/bls-gov-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Bls Gov Finops](https://apis.io/finops/bls-gov/bls-gov-finops/)
+- [Bureau of Labor Statistics Finops](https://apis.io/finops/bls-gov/bls-gov-finops/)
 
 ## Where to find this API
 
@@ -166,7 +167,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.bls.gov/)
 - [Documentation](https://www.bls.gov/developers/home.htm)
-- [Blog](https://www.bls.gov/bls/news.htm)
 - [Terms of service](https://www.bls.gov/developers/termsOfService.htm)
 
 ## API Evangelist rating
